@@ -1,3 +1,3 @@
 Hello, 
 
-this folder contains bash scripts which automate common linux system administrator tasks 
+this repository contains bash scripts which automate common linux system administrator tasks 
